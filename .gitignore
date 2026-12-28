@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+runs/
+*.pt
+*.pth
+.env*
+kaggle.json
+.DS_Store
+
+# Keep internal course notes, agent configs, drafts, and intermediate runs local only
+AGENTS.md
+docs/
+submission-review/
+notebooks/
+results/*
+!results/final/
+tests/check_duration_replay.py
+tests/check_notebook.py
+tests/check_release_start.py
